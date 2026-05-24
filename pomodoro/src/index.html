@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>番茄钟</title>
+    <script type="module" src="/main.js" defer></script>
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <h1>番茄钟</h1>
+      </header>
+
+      <div class="mode-indicator">
+        <span id="mode-label" class="mode-label">工作时间</span>
+      </div>
+
+      <div class="timer-container">
+        <svg class="progress-ring" viewBox="0 0 200 200">
+          <circle class="progress-ring-bg" cx="100" cy="100" r="90" />
+          <circle id="progress-ring" class="progress-ring-progress" cx="100" cy="100" r="90" />
+        </svg>
+        <div class="timer-display">
+          <span id="timer-minutes">25</span>
+          <span class="timer-separator">:</span>
+          <span id="timer-seconds">00</span>
+        </div>
+      </div>
+
+      <div class="pomodoro-count">
+        <span class="tomato-icon">🍅</span>
+        <span id="pomodoro-count">0</span>
+        <span class="count-label">个番茄完成</span>
+      </div>
+
+      <div class="controls">
+        <button id="reset-btn" class="btn btn-secondary">重置</button>
+        <button id="start-pause-btn" class="btn btn-primary">开始</button>
+        <button id="skip-btn" class="btn btn-secondary">跳过</button>
+      </div>
+
+      <footer>
+        <p class="tip">专注工作，高效休息</p>
+      </footer>
+    </div>
+  </body>
+</html>

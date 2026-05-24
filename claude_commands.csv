@@ -1,0 +1,22 @@
+类型,命令,功能
+斜杠命令,/help,获取 Claude Code 使用帮助
+斜杠命令,/config,配置主题、模型等设置
+斜杠命令,/clear,清除当前对话
+斜杠命令,/model,切换模型 (opus/sonnet/haiku)
+斜杠命令,/fast,切换快速模式
+斜杠命令,/tasks,查看任务列表
+斜杠命令,/commit,创建 git 提交
+斜杠命令,/pr,创建 Pull Request
+斜杠命令,/review,审核 Pull Request
+斜杠命令,/security-review,对变更进行安全审查
+斜杠命令,/shortcut,查看/管理键盘快捷键
+斜杠命令,/loop,设置定时循环任务
+Skills 技能,update-config,配置 Claude Code 行为
+Skills 技能,keybindings-help,自定义快捷键
+Skills 技能,simplify,优化代码质量
+Skills 技能,fewer-permission-prompts,减少权限提示
+Skills 技能,loop,定期执行任务
+Skills 技能,claude-api,构建 Claude API 应用
+Skills 技能,init,初始化 CLAUDE.md 文档
+Skills 技能,review,PR 审核
+Skills 技能,security-review,安全审查
