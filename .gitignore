@@ -1,18 +1,9 @@
-# Local Claude Code overrides
+# Local Claude Code overrides (may contain machine-specific paths)
 .claude/settings.local.json
 
 # Packaged binaries / local outputs
-*.exe
 pomodoro/*.exe
 
 # Dependencies
 node_modules/
 pomodoro/node_modules/
-pomodoro/src-tauri/target/
-
-# Temp / cache
-__pycache__/
-*.pyc
-
-# Build artifacts
-pomodoro/src-tauri/target/
